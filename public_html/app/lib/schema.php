@@ -324,7 +324,7 @@ function default_page_seo(): array
         'leistungen' => ['Unsere Leistungen | DALZONE Gebäudeservice', 'Alle Leistungen von DALZONE: Objektbetreuung, Reinigung, Fahrzeugpflege, Garten- und Außenanlagenpflege, Entrümpelung, Montage und Trockenbau.', ''],
         'galerie' => ['Galerie | DALZONE Gebäudeservice', 'Einblicke in Arbeiten von DALZONE.', ''],
         'kontakt' => ['Kontakt & Anfrage | DALZONE Gebäudeservice', 'Schreiben Sie DALZONE: unverbindliche Anfrage zu Reinigung, Objektbetreuung, Gartenpflege, Montage und Trockenbau.', ''],
-        'impressum' => ['Impressum | DALZONE', 'Impressum der DALZONE Gebäudeservice & Objektbetreuung GmbH.', ''],
+        'impressum' => ['Impressum | DALZONE', 'Impressum der DALZONE Gebäudeservice & Objektbetreuung.', ''],
         'datenschutz' => ['Datenschutzerklärung | DALZONE', 'Informationen zur Verarbeitung personenbezogener Daten.', ''],
     ];
 }
